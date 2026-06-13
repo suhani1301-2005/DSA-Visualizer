@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Linked List Visualizer</title>
+
+    <link rel = "stylesheet"
+            href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+<body>
+    
+    <div class="background">
+        <div class="grid-background"></div>
+        <div class="floating-particles"></div>
+    </div>
+      <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-icon">⚙️</span>
+                <span class="logo-text">DSA Visualizer</span>
+            </div>
+            
+            <div class="navbar-menu">
+                <a href="/" class="nav-link home-btn">Home</a>
+                
+                <div class="dropdown">
+                    <button class="nav-link dropdown-btn">
+                        Data Structure
+                        <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8">
+                            <path d="M1 1l5 5 5-5" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="/linked-list">Linked List</a>
+                        <a href="#stack">Stack</a>
+                        <a href="#queue">Queue</a>
+                        <a href="#tree">Tree</a>
+                        <a href="#graph">Graph</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="linked-list-container">
+
+
+    <!-- PAGE HEADER -->
+
+<div class="page-header">
+
+    <h1 class="page-title">
+        Linked List Visualizer
+    </h1>
+
+    <p class="page-subtitle">
+        Learn and visualize Linked List operations in real time.
+    </p>
+
+</div>
+
+<!-- WORKSPACE -->
+
+<section class="workspace">
+
+    <!-- VISUALIZATION -->
+
+    <div class="visualization-panel">
+
+        <h2>Visualization Area</h2>
+        <div id="animation-area"></div>
+        <div id="visualization-area">
+            
+        </div>
+
+    </div>
+
+    <!-- CONTROLS -->
+
+    <div class="controls-box">
+
+        <h3>Input Value</h3>
+
+        <input
+            type="number"
+            id="nodeValue"
+            class="input-field"
+            placeholder="Enter value">
+
+        <div class="button-group">
+
+            <button id="insertBeginningBtn" class="operation-btn">
+                Insert Beginning
+            </button>
+
+             <button id="insertEndBtn" class="operation-btn">
+                Insert End
+            </button>
+
+            <button id="deleteBtn" class="operation-btn">
+                Delete
+            </button>
+
+            <button id="searchBtn" class="operation-btn">
+                Search
+            </button>
+
+            <button id="reverseBtn" class="operation-btn">
+                Reverse
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- OUTPUT -->
+
+
+    <!-- OUTPUT -->
+
+    <div class="info-box">
+
+        <h3>Output</h3>
+
+        <p id="output-message">
+            Waiting for operation...
+        </p>
+
+    </div>
+
+    <!-- COMPLEXITY -->
+
+
+        <div class="info-box">
+
+    <h3>Complexity Analysis</h3>
+
+    <div class="complexity-table">
+
+        <div class="complexity-row">
+            <span>Insert Beginning</span>
+            <span>O(1)</span>
+        </div>
+
+        <div class="complexity-row">
+            <span>Insert End</span>
+            <span>O(n)</span>
+        </div>
+
+        <div class="complexity-row">
+            <span>Delete</span>
+            <span>O(n)</span>
+        </div>
+
+        <div class="complexity-row">
+            <span>Search</span>
+            <span>O(n)</span>
+        </div>
+
+        <div class="complexity-row">
+            <span>Reverse</span>
+            <span>O(n)</span>
+        </div>
+
+    </div>
+
+</div>
+
+    </div>
+
+</section>
+<!-- linked-list-container end -->
+</div>
+<script src="{{ url_for('static', filename='js/linked-list.js') }}"></script>
+    
+</body>
+</html>

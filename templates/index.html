@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Visualizer - Event Driven DSA Platform</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-icon">⚙️</span>
+                <span class="logo-text">DSA Visualizer</span>
+            </div>
+            
+            <div class="navbar-menu">
+                <a href="#home" class="nav-link home-btn">Home</a>
+                
+                <div class="dropdown">
+                    <button class="nav-link dropdown-btn">
+                        Data Structure
+                        <svg class="dropdown-icon" width="12" height="8" viewBox="0 0 12 8">
+                            <path d="M1 1l5 5 5-5" stroke="currentColor" fill="none" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <div class="dropdown-content">
+                        <a href="#linked-list">Linked List</a>
+                        <a href="#stack">Stack</a>
+                        <a href="#queue">Queue</a>
+                        <a href="#tree">Tree</a>
+                        <a href="#graph">Graph</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Animated background -->
+        <div class="background">
+            <div class="grid-background"></div>
+            <div class="floating-particles"></div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Visualize Data Structures Through <span class="gradient-text">Events</span>
+            </h1>
+            <p class="hero-subtitle">
+                Interact with data structures. Every action you perform triggers an event that is processed and visualized in real-time.
+            </p>
+            <button class="cta-button">Get Started</button>
+        </div>
+    </section>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
